@@ -1,0 +1,59 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-image: url(bg_login.jpg);
+    background-size: cover;
+
+}
+.wrapper{
+    width:100%;
+    height: auto;
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 1200px;
+    height: 1250px;
+    background: transparent;
+    border-radius: 5px;
+    font-size: 50pt;
+    border-color: none;
+    backdrop-filter: blur(50px);
+    color:white;
+    border-radius: 100px;
+    padding-left: 100px;
+    padding-bottom: 400px;
+    background-size: cover;
+    position: fixed;
+}
+.center{
+    padding-left: 350px;
+    font-family: "DaunPenh (Body CS)";
+}
+.image{
+    padding-left: 310px;
+    padding-top: 100px;
+}
+.input-box{
+    font-family: "DaunPenh (Body CS)";
+    color: white;
+    
+    
+}
+.forgot-password{
+    padding-top: 70px;
+    padding-left: 280px;
+    font-size: 40pt;
+    outline-color: aliceblue;
+    
+}
+
+
